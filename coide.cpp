@@ -16,7 +16,7 @@ int main() {
     cout << "What is 12 x 12? ";
     time_t start = time(0);
     cin >> answer;
-    cout << (answer == 144 ? "Correct!" : "Wrong! Answer is 144.") << endl;
+    cout << (answer == 144 ? "correct" : "wrong") << endl;
     cout << "You took " << (time(0) - start) << " seconds." << endl;
 
     return 0;
